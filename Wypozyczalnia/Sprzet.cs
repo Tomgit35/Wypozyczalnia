@@ -19,4 +19,10 @@ public abstract class Sprzet
         Nazwa = nazwa;
         CzyDostepny = true;
     }
+
+    public virtual string Opis()
+    {
+        string dostepnosc = CzyDostepny ? "Dostępny" : "Niedostępny";
+        return Id + " " + Nazwa + " " + dostepnosc;
+    }
 }
